@@ -1,12 +1,25 @@
 {
-  "47ae19df7db7edc8ff768d66493a1f5a": {
-    "home": "Real Valladolid CF",
-    "away": "Real Sociedad B",
-    "league": "La Liga 2 - Spain - soccer_spain_segunda_division",
-    "odd_home": 1.6,
-    "odd_away": 3.95,
-    "commence_time": "2026-11-28T20:00:00Z",
-    "timestamp": "2026-11-28T19:55:32.802696+00:00",
+  "e3b471ce6669eeb025235678fd3e6a0d": {
+    "home": "IFK Norrkoping",
+    "away": "\u00d6stersunds FK",
+    "league": "Superettan - Sweden - soccer_sweden_superettan",
+    "odd_home": 2.25,
+    "odd_away": 3.01,
+    "commence_time": "2026-10-31T12:00:00Z",
+    "timestamp": "2026-10-31T12:01:05.887763",
+    "pre_alert_sent": false,
+    "alert_sent": false,
+    "last_side": null,
+    "last_alert_time": null
+  },
+  "fde3790b1f7bc694043acd05fc1c65f6": {
+    "home": "Rubin Kazan",
+    "away": "FC Fakel Voronezh",
+    "league": "Premier League - Russia - soccer_russia_premier_league",
+    "odd_home": 1.97,
+    "odd_away": 4.55,
+    "commence_time": "2026-10-31T12:15:00Z",
+    "timestamp": "2026-10-31T12:01:05.887763",
     "pre_alert_sent": false,
     "alert_sent": false,
     "last_side": null,
