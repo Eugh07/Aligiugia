@@ -1,15 +1,1 @@
-{
-  "41622f9b0fead5306149cf5e68c1ac02": {
-    "home": "Andorra CF",
-    "away": "Oviedo",
-    "league": "La Liga 2 - Spain - soccer_spain_segunda_division",
-    "odd_home": 1.01,
-    "odd_away": 100.0,
-    "commence_time": "2026-12-05T17:30:00Z",
-    "timestamp": "2026-12-05T19:35:38.814526+00:00",
-    "pre_alert_sent": false,
-    "alert_sent": false,
-    "last_side": null,
-    "last_alert_time": null
-  }
-}
+{}
