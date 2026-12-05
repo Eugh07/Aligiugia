@@ -1,25 +1,12 @@
 {
-  "bfd4403d5e49ce329c226c94d1bae155": {
-    "home": "V\u00e5lerenga",
-    "away": "Rosenborg",
-    "league": "Eliteserien - Norway - soccer_norway_eliteserien",
-    "odd_home": 42.0,
-    "odd_away": 12.0,
-    "commence_time": "2026-12-05T17:00:00Z",
-    "timestamp": "2026-12-05T19:15:42.835300+00:00",
-    "pre_alert_sent": false,
-    "alert_sent": false,
-    "last_side": null,
-    "last_alert_time": null
-  },
   "41622f9b0fead5306149cf5e68c1ac02": {
     "home": "Andorra CF",
     "away": "Oviedo",
     "league": "La Liga 2 - Spain - soccer_spain_segunda_division",
     "odd_home": 1.02,
-    "odd_away": 61.0,
+    "odd_away": 125.0,
     "commence_time": "2026-12-05T17:30:00Z",
-    "timestamp": "2026-12-05T19:15:42.835300+00:00",
+    "timestamp": "2026-12-05T19:20:41.267251+00:00",
     "pre_alert_sent": false,
     "alert_sent": false,
     "last_side": null,
