@@ -1,1 +1,15 @@
-{}
+{
+  "5afa7d67daab2f3dd9aecd3562a7440c": {
+    "home": "Tenerife",
+    "away": "CD Eldense",
+    "league": "La Liga 2 - Spain - soccer_spain_segunda_division",
+    "odd_home": 2.12,
+    "odd_away": 3.55,
+    "commence_time": "2026-12-05T20:00:00Z",
+    "timestamp": "2026-12-05T19:45:46.173151+00:00",
+    "pre_alert_sent": false,
+    "alert_sent": false,
+    "last_side": null,
+    "last_alert_time": null
+  }
+}
