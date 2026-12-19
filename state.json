@@ -1,1 +1,15 @@
-{}
+{
+  "29121be04f9999a9537f38b5d0c45da4": {
+    "home": "Sabadell FC",
+    "away": "Las Palmas",
+    "league": "La Liga 2 - Spain - soccer_spain_segunda_division",
+    "odd_home": 1.93,
+    "odd_away": 4.1,
+    "commence_time": "2026-12-19T13:00:00Z",
+    "timestamp": "2026-12-19T12:31:30.984732+00:00",
+    "pre_alert_sent": false,
+    "alert_sent": false,
+    "last_side": null,
+    "last_alert_time": null
+  }
+}
